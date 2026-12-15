@@ -25,7 +25,6 @@ One file per record, in `records/`, named `<id>.yaml`.
 | `Loophole` | `LOOP-` | The gap that made the act possible |
 | `Remediation` | `REM-` | A proposed fix for one or more loopholes |
 | `Decision` | `DEC-` | A court order or opinion, with votes and dissents. No `court` field means the Supreme Court; a lower court sets `court` and `court_name`, and may list `judges` |
-| `PrecedentViolation` | `PV-` | A decision set against the precedent it breaks |
 | `Actor` | `ACT-` | A person or institution, with offices held and dates |
 | `Provision` | `PROV-` | A constitutional clause, statute, or case, as Bluebook parts |
 | `Payment` | `PAY-` | Money moving from a payer to a payee, through any intermediaries, with amount, date, and basis |

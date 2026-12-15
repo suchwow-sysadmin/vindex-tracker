@@ -5,18 +5,17 @@ Definitions of every term are in [GUIDE.md](GUIDE.md).
 
 | Type | Count |
 |---|---|
-| Violations | 76 |
+| Alleged | 76 |
 | Categories | 13 |
 | People and institutions | 145 |
 | Laws | 67 |
 | Loopholes | 24 |
 | Fixes | 1 |
 | Court decisions | 80 |
-| Breaks with precedent | 1 |
 | Payments | 28 |
 | Sources | 409 |
 
-## Violations
+## Alleged
 
 An act by an official, traced to the law it is said to break.
 
@@ -456,12 +455,6 @@ Court rulings, including Supreme Court emergency orders.
 - `DEC-2026-10-23-newsom-v-trump-ca9-opinion` Newsom v. Trump _(draft)_
 - `DEC-2026-10-26-comey-v-doj-sdny` Comey v. United States Department of Justice _(draft)_
 - `DEC-2026-11-17-ddc-26mc144-omar-warrant-records-minute-order` In re Application of Fourteen Press Organizations for Access to Sealed Search Warrant Records (consolidated with Nos. 26-mc-145 and 26-mc-147) _(draft)_
-
-## Breaks with precedent
-
-A ruling recorded next to the precedent it departs from.
-
-- `PV-2026-06-29-trump-v-slaughter-humphreys-executor` PV-2026-06-29-trump-v-slaughter-humphreys-executor _(draft)_
 
 ## Payments
 

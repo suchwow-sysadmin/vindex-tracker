@@ -23,7 +23,6 @@ Every term used in the records is defined in this guide. The full list of record
 | Loophole | `LOOP-` | The gap in the law that permitted the act. |
 | Fix | `REM-` | A proposed change that would close a loophole: an amendment, a law, a regulation, or a court rule. |
 | Court decision | `DEC-` | A ruling by any federal court, including Supreme Court emergency ("shadow docket") orders, with the votes and dissents. |
-| Break with precedent | `PV-` | A ruling recorded next to the earlier precedent it departs from. |
 | Payment | `PAY-` | Money moving from a payer to a payee, through any intermediaries, with the amount where it is known. |
 | Source | `SRC-` | A document on which records rest, such as a law, a court filing or an official page, with the date of retrieval and its hash. |
 

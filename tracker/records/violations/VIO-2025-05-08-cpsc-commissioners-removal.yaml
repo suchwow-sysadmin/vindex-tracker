@@ -48,7 +48,7 @@ sources:
   - SRC-scotus-25a11-application
   - SRC-lii-usc-15-2053
 notes: >-
-  The District Court for the District of Maryland granted the commissioners summary judgment (DEC-2025-06-13-boyle-v-trump-dmd). Legal status: found by court; precedent later overruled. A court ruled the removal unlawful under the precedent controlling when it was made; on June 29, 2026 the Supreme Court overruled that precedent in Trump v. Slaughter (DEC-2026-06-29-trump-v-slaughter). See PV-2026-06-29-trump-v-slaughter-humphreys-executor.
+  The District Court for the District of Maryland granted the commissioners summary judgment (DEC-2025-06-13-boyle-v-trump-dmd). Legal status: found by court; precedent later overruled. A court ruled the removal unlawful under the precedent controlling when it was made; on June 29, 2026 the Supreme Court overruled that precedent in Trump v. Slaughter (DEC-2026-06-29-trump-v-slaughter). See DEC-2026-06-29-trump-v-slaughter.
   Draft written 2026-11-19 from fetched, hashed sources only. The district court found the removals
   unlawful, but the Supreme Court stayed that judgment and said its stays "inform how a court should
   exercise its equitable discretion" without being "conclusive as to the merits". legal_status is

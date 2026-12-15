@@ -22,7 +22,6 @@
     "loopId": { "type": "string", "pattern": "^LOOP-[a-z0-9]+(-[a-z0-9]+)*$" },
     "remId": { "type": "string", "pattern": "^REM-[a-z0-9]+(-[a-z0-9]+)*$" },
     "decId": { "type": "string", "pattern": "^DEC-[a-z0-9]+(-[a-z0-9]+)*$" },
-    "pvId": { "type": "string", "pattern": "^PV-[a-z0-9]+(-[a-z0-9]+)*$" },
     "actId": { "type": "string", "pattern": "^ACT-[a-z0-9]+(-[a-z0-9]+)*$" },
     "provId": { "type": "string", "pattern": "^PROV-[a-z0-9]+(-[a-z0-9]+)*$" },
     "srcId": { "type": "string", "pattern": "^SRC-[a-z0-9]+(-[a-z0-9]+)*$" },

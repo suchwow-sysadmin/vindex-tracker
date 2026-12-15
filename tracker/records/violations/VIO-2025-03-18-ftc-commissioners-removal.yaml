@@ -56,7 +56,7 @@ sources:
   - SRC-scotus-docket-25-332
   - SRC-lii-usc-15-41
 notes: >-
-  The District Court for the District of Columbia granted Slaughter summary judgment under Humphrey's Executor (DEC-2025-07-17-slaughter-v-trump-ddc). Legal status: found by court; precedent later overruled. A court ruled the removal unlawful under the precedent controlling when it was made; on June 29, 2026 the Supreme Court overruled that precedent in Trump v. Slaughter (DEC-2026-06-29-trump-v-slaughter). See PV-2026-06-29-trump-v-slaughter-humphreys-executor.
+  The District Court for the District of Columbia granted Slaughter summary judgment under Humphrey's Executor (DEC-2025-07-17-slaughter-v-trump-ddc). Legal status: found by court; precedent later overruled. A court ruled the removal unlawful under the precedent controlling when it was made; on June 29, 2026 the Supreme Court overruled that precedent in Trump v. Slaughter (DEC-2026-06-29-trump-v-slaughter). See DEC-2026-06-29-trump-v-slaughter.
   Draft written 2026-11-19 from fetched, hashed sources only. History: the district court (D.D.C.,
   Judge AliKhan, July 17, 2025) found the removal unlawful; that finding was reversed by the Supreme
   Court on June 29, 2026, which held the FTC removal protection unconstitutional. legal_status is
@@ -68,8 +68,8 @@ notes: >-
   were dismissed as moot by the district court. The Supreme Court syllabus places the firing
   earlier: "Soon after President Trump began his second term in January 2025, he fired the FTC’s two
   Democratic appointees"; the district court and the application say March 2025, and this record
-  uses the application's date. The PrecedentViolation for the overruling is
-  PV-2026-06-29-trump-v-slaughter-humphreys-executor. Recorded as office-holders in
+  uses the application's date.
+  Recorded as office-holders in
   ACT-rebecca-slaughter and ACT-alvaro-bedoya.
 verification:
   status: draft

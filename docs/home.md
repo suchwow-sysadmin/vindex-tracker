@@ -7,7 +7,7 @@ permalink: /
 
 A public record of alleged violations of the U.S. Constitution by federal officials, and of alleged breaches of the scope of their duties or of legal, social and similar norms. Each record traces one act to the official who did it and the law or norm it is said to break, along with the loophole that allowed it and a fix that would close it.
 
-The name is the Latin root of *vindicate*. A *vindex* was one who asserted a claim or defended a right under law, and the name is used in that sense only.
+The name is the Latin root of *vindicate*. A *vindex* was one who asserted a claim or defended a right under law.
 
 <div class="cards">
   <a class="card" href="vindex.html"><b>The records</b><span>Searchable by name, law, date or dollar amount. Each record links to the records it cites.</span></a>
@@ -41,7 +41,7 @@ A record marked *found by court* or *found by official body* names the ruling or
 
 ## The Supreme Court's shadow docket
 
-Emergency rulings receive the same treatment. A ruling that departs from precedent is recorded alongside the precedent it departs from, with the votes and the dissents.
+Emergency rulings receive the same treatment. Each emergency ruling is recorded as a court decision, with the votes and the dissents.
 
 ## Direction of the project
 

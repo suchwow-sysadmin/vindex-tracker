@@ -45,3 +45,47 @@ describe("build", () => {
     expect(data).not.toContain("<");
   });
 });
+
+// Search ranking is checked against the real records: what a reader types, and
+// the record that must come first. The ranking code is the same string the page embeds.
+import { SEARCH_JS, titleOf } from "../src/build";
+
+describe("record search", async () => {
+  const { records } = await validateDir(join(import.meta.dir, "..", "records"));
+  const rows = records.map((r) => ({ id: r.id, kind: r.kind, title: titleOf(r), data: r.data }));
+  const { search } = new Function(`${SEARCH_JS}; return { search };`)() as {
+    search: (rows: unknown[], q: string) => { id: string }[];
+  };
+  const first = (q: string) => search(rows, q)[0]?.id;
+
+  test.each([
+    ["hegseth", "ACT-pete-hegseth"],
+    ["Hegseth", "ACT-pete-hegseth"],
+    ["p hegseth", "ACT-pete-hegseth"],
+    ["Hegseth, Pete", "ACT-pete-hegseth"],
+    ["pete hegseth", "ACT-pete-hegseth"],
+    ["richardson", "ACT-cardell-k-richardson-sr"],
+    ["department of war", "ACT-us-department-of-war"],
+    ["Department of War", "ACT-us-department-of-war"],
+    ["federal bureau of investigation", "ACT-fbi"],
+    ["fbi", "ACT-fbi"],
+  ])("%p puts %p first", (q, id) => {
+    expect(first(q)).toBe(id);
+  });
+
+  test("a name search still finds every record that mentions the name", () => {
+    const hits = search(rows, "hegseth").map((r) => r.id);
+    const mentions = rows.filter((r) => JSON.stringify(r).toLowerCase().includes("hegseth")).map((r) => r.id);
+    expect(new Set(hits)).toEqual(new Set(mentions));
+  });
+
+  test("a short query matches whole words, not letters inside other words", () => {
+    const hits = search(rows, "ice");
+    expect(hits.length).toBeGreaterThan(0);
+    for (const r of hits) expect(JSON.stringify(r)).toMatch(/\bice\b/i);
+  });
+
+  test("an empty query returns every record", () => {
+    expect(search(rows, "  ").length).toBe(rows.length);
+  });
+});

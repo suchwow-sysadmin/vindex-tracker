@@ -2,7 +2,7 @@
 
 A public record of alleged violations of the U.S. Constitution by federal officials, and of alleged breaches of the scope of their duties or of legal, social and similar norms. Each record traces one act to the official who did it and the law or norm it is said to break, along with the loophole that allowed it and a fix that would close it.
 
-The name is the Latin root of *vindicate*. A *vindex* was one who asserted a claim or defended a right under law, and the name is used in that sense only.
+The name is the Latin root of *vindicate*. A *vindex* was one who asserted a claim or defended a right under law.
 
 **[All records may be browsed online](https://suchwow-sysadmin.github.io/vindex-tracker/vindex.html)**, with search and filters, and with no download required. The project home page is at [suchwow-sysadmin.github.io/vindex-tracker](https://suchwow-sysadmin.github.io/vindex-tracker/).
 
@@ -80,65 +80,14 @@ docs/                  material for readers
 tracker/               the record itself
   records/             one plain-text file per record, the master copy
     violations/  decisions/  actors/  provisions/  sources/
-    loopholes/  remediations/  payments/  categories/  precedent-violations/
+    loopholes/  remediations/  payments/  categories/
   schema/              the rules every record must follow
   src/                 validator, citation checker, page and database builder, Congress import
   test/                tests for all of the above
   TRACKER-CLI-REF.md   technical reference for the data model
 ```
 
-The text files in `tracker/records/` are the master copy. Everything in `docs/` marked *generated* is rebuilt from them.
-
-## Adding or correcting a record
-
-[Bun](https://bun.sh) is required. Dependencies are installed once:
-
-```bash
-cd tracker
-bun install
-```
-
-1. **The source is obtained first.** No record is accepted without a source. The document is saved, its hash (`shasum -a 256 <file>`) is computed, and a `Source` record is written with the URL, the date of retrieval and the hash.
-2. **A similar record** in `tracker/records/` is copied and edited. The file name must be the record's `id` followed by `.yaml`.
-3. **The gate is run:**
-
-   ```bash
-   bun run check
-   ```
-
-   This runs the tests, checks every record against the rules, checks every quoted law against its official text, and rebuilds `docs/`. It must complete without errors before anything is committed.
-
-Other commands, all run from `tracker/`:
-
-| Command | Function |
-|---|---|
-| `bun run check` | Tests, validation, citation check and build, as one gate |
-| `bun run validate` | Checks every record against the rules |
-| `bun run cite-check` | Fetches each cited law and confirms that the quoted passage appears in it |
-| `bun run build` | Rebuilds `docs/vindex.html`, `docs/INDEX.md` and `docs/vindex.db` |
-| `bun run stats` | Counts records by type and verification status |
-| `bun run import-congress` | Fills in official details (office, state, district, party) for members of Congress already named in a record. With `--all`, every member is written, but members to whom no record refers are then rejected by `check` |
-
-The Congress data may be refreshed once the 120th Congress is seated (January 3, 2027) with:
-
-```bash
-bun src/import-congress.ts --raw <empty-folder> --fetch --retrieved-on YYYY-MM-DD
-```
-
-### Rules every record must follow
-
-1. **No source, no record.** Alleged violations, decisions and payments require at least one fetched and hashed source.
-2. **Software never marks a record verified.** That status may be set only by a named reviewer.
-3. **Quotations are exact.** Every quoted sentence must appear word for word in the cited source.
-4. **Findings name their finding.** A record marked *found by court* or *found by official body* must name the ruling or finding. Where a higher court has reversed it, the label is changed and the history is set out in the notes. Where the Supreme Court has since overruled the precedent on which the ruling rested, the record is marked *found by court, precedent later overruled*, and both rulings are named.
-5. **The other side is recorded.** Every alleged violation records the official's stated defense, in the official's own words.
-6. **No one is listed for doing nothing.** A person or institution receives a record only when another record names them: as an actor (*primary*, *enabling*), as the party acted against (*target*), or as a party to a case. Anyone to whom no record refers is rejected by `bun run check`.
-7. **Victims and private individuals are not tracked.** No records are kept for them, and no personal details are recorded.
-8. **Unidentified agents are named only by official sources.** An unidentified agent remains a "ghost" record until named in a charging document, court filing or official investigation. No identification is made from photographs, video, facial recognition or tips.
-9. **"Unqualified" is stated with its basis:** the statutory requirement, or the official record set against the duties of the office.
-10. **Citations follow Bluebook form.** Citations to the Constitution, statutes and cases are assembled from their parts, and any citation that departs from its parts is rejected by `bun run check`. Citations to court decisions are entered in Bluebook form but are not checked by software. A correctly formed citation identifies the law a record invokes; it is not a finding that the law was broken, and a record remains an allegation unless its legal status states otherwise. A record of a breached norm may carry no legal citation, since a norm is not a law.
-
-Every field is described in [tracker/TRACKER-CLI-REF.md](tracker/TRACKER-CLI-REF.md). Prospective contributors should first read [CONTRIBUTING.md](CONTRIBUTING.md).
+The text files in `tracker/records/` are the master copy. Everything in `docs/` marked *generated* is rebuilt from them. The rules every record follows, and the commands that check and rebuild them, are set out in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Contact
 

@@ -2,7 +2,7 @@
 
 A public record of alleged violations of the U.S. Constitution by federal officials, and of alleged breaches of the scope of their duties or of legal, social and similar norms. Each record traces one act from the person who committed it to the law or norm it is said to break. The loophole that permitted the act, and a remedy that would close it, are also identified.
 
-The Supreme Court's emergency "shadow docket" receives the same treatment. A ruling that departs from precedent is recorded alongside the precedent it departs from, with the votes and the dissents.
+The Supreme Court's emergency "shadow docket" receives the same treatment. Each emergency ruling is recorded as a court decision, with the votes and the dissents.
 
 ## Basis for reliance
 
@@ -20,11 +20,11 @@ The Supreme Court's emergency "shadow docket" receives the same treatment. A rul
 
 ## Present state
 
-- 844 records: 76 alleged violations, 80 federal court decisions, 28 payments, 145 officials and institutions, 67 laws, 409 sources, 24 loopholes, 13 categories, 1 remediation and 1 break with precedent. Payments are traced from payer to payee through any intermediaries. No record has yet been verified by a human reviewer.
+- Records of alleged violations, federal court decisions, payments, officials and institutions, laws, sources, loopholes, categories and remediations. Current counts are given under [All records](INDEX.html). Payments are traced from payer to payee through any intermediaries. No record has yet been verified by a human reviewer.
 
-- A validator that rejects any record breaking the rules above, supported by 90 automated tests.
+- A validator that rejects any record breaking the rules above, supported by automated tests.
 
-- A citation checker that fetches the primary text of each law and confirms that the quotation matches. All 67 cited laws pass.
+- A citation checker that fetches the primary text of each law and confirms that the quotation matches. Every cited law passes.
 
 - A public, read-only site, a spreadsheet and a database, all rebuilt from the records.
 

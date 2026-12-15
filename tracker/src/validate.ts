@@ -12,7 +12,7 @@ export interface Result { records: Rec[]; errors: Issue[] }
 
 const SCHEMA_DIR = join(import.meta.dir, "..", "schema");
 /** Any string shaped like this, anywhere in a record, is a reference to another record. */
-const ID_RE = /^(CAT|VIO|LOOP|REM|DEC|PV|ACT|PROV|SRC|PAY)-[a-z0-9]+(-[a-z0-9]+)*$/;
+const ID_RE = /^(CAT|VIO|LOOP|REM|DEC|ACT|PROV|SRC|PAY)-[a-z0-9]+(-[a-z0-9]+)*$/;
 
 let cache: Record<string, ValidateFunction> | undefined;
 

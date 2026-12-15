@@ -37,7 +37,7 @@ function edit(dir: string, id: string, fn: (rec: any) => void) {
 }
 afterAll(() => temps.forEach((d) => rmSync(d, { recursive: true, force: true })));
 
-const KINDS = ["Category", "Source", "Provision", "Actor", "Loophole", "Remediation", "Violation", "Decision", "PrecedentViolation", "Payment"];
+const KINDS = ["Category", "Source", "Provision", "Actor", "Loophole", "Remediation", "Violation", "Decision", "Payment"];
 
 /** Each case: a name, the defect, the error code expected, and the record it must be reported against. */
 const defects: [string, (dir: string) => void, string, string][] = [
