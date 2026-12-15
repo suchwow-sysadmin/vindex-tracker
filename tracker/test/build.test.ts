@@ -16,6 +16,21 @@ async function built() {
 }
 
 describe("build", () => {
+  test("every inline script in the records page parses", async () => {
+    const { out } = await built();
+    const html = readFileSync(join(out, "vindex.html"), "utf8");
+    const scripts = [...html.matchAll(/<script(?![^>]*application\/json)[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+    expect(scripts.length).toBeGreaterThan(0);
+    for (const code of scripts) expect(() => new Function(code)).not.toThrow();
+  });
+
+  test("a web address in a record renders as an outbound link", async () => {
+    const { out } = await built();
+    const html = readFileSync(join(out, "vindex.html"), "utf8");
+    expect(html).toContain(`v.startsWith("https://")`);
+    expect(html).toContain(`target:"_blank",rel:"noopener noreferrer"`);
+  });
+
   test("database holds one row per record and every reference as a link", async () => {
     const { out, records } = await built();
     const db = new Database(join(out, "vindex.db"), { readonly: true });

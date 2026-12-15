@@ -143,15 +143,15 @@ export function buildHtml(records: Rec[]): string {
 .bar{display:flex;flex-wrap:wrap;gap:8px;padding:8px 16px;max-width:1100px;margin:auto}
 input,select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}input{flex:1 1 240px}
 main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px;padding:8px 16px 40px;max-width:1100px;margin:auto}
-@media (max-width:760px){main{grid-template-columns:1fr}}
+@media (max-width:760px){main{grid-template-columns:1fr}#detail{position:static;max-height:none;overflow:visible}}
 ul{list-style:none;margin:0;padding:0}li button{all:unset;display:block;width:100%;box-sizing:border-box;cursor:pointer;padding:10px 12px;border-bottom:1px solid var(--line)}
 li button:hover,li button[aria-current]{background:var(--card)}.k{color:var(--muted);font-size:13px}
 .badge{font-size:12px;padding:1px 6px;border-radius:6px;border:1px solid currentColor;margin-left:6px}
 .draft{color:var(--draft)}.cited{color:var(--cited)}.verified{color:var(--verified)}
-#detail{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;align-self:start;position:sticky;top:12px;overflow-wrap:anywhere}
+#detail{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;align-self:start;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow-y:auto;overscroll-behavior:contain;overflow-wrap:anywhere}
 #detail h2{margin:0 0 4px;font-size:20px}dl{margin:12px 0 0}dt{font-weight:600;margin-top:10px;font-size:14px;color:var(--muted)}dd{margin:2px 0 0}
 .theme{font:inherit;font-size:14px;background:none;border:1px solid var(--line);border-radius:6px;color:var(--muted);padding:2px 10px;cursor:pointer}.theme:hover{color:var(--accent);border-color:var(--accent)}a{color:var(--accent);cursor:pointer}.count{color:var(--muted);padding:0 16px;max-width:1100px;margin:auto;font-size:14px}
-@media print{:root,:root[data-theme]{--bg:#fff;--fg:#000;--muted:#333;--line:#bbb;--card:#fff;--accent:#000;--draft:#000;--cited:#000;--verified:#000}.site,.bar,#list,.count{display:none}main{display:block}#detail{position:static;border:0;padding:0}}
+@media print{:root,:root[data-theme]{--bg:#fff;--fg:#000;--muted:#333;--line:#bbb;--card:#fff;--accent:#000;--draft:#000;--cited:#000;--verified:#000}.site,.bar,#list,.count{display:none}main{display:block}#detail{position:static;border:0;padding:0;max-height:none;overflow:visible}}
 </style></head><body>
 <header class="site"><div class="nav"><a class="brand" href="./">VINDEX</a><nav><a href="vindex.html" class="on">Browse records</a> · <a href="vindex.xlsx">Spreadsheet</a> · <a href="GUIDE.html">Guide</a> · <a href="INDEX.html">All records</a> · <a href="VINDEX-PLAN.html">About</a></nav><button id="theme" class="theme" type="button">Light mode</button></div></header>
 <div class="intro"><h1>Browse records</h1><p>Every record in the tracker. A record is opened by selecting it; any linked ID leads to the record it refers to.</p></div>
@@ -172,6 +172,7 @@ ${SEARCH_JS}
 function badge(s){return s?el("span",{class:"badge "+s},s):""}
 function value(v){
   if(typeof v==="string"&&ID.test(v)&&byId.has(v)){const a=el("a",{href:"#"+v},v);return a}
+  if(typeof v==="string"&&(v.startsWith("https://")||v.startsWith("http://"))&&!v.includes(" "))return el("a",{href:v,target:"_blank",rel:"noopener noreferrer"},v);
   if(Array.isArray(v)){const u=el("ul");for(const x of v)u.append(el("li",{},value(x)));return u}
   if(v&&typeof v==="object"){const d=el("dl");for(const[k,x]of Object.entries(v)){d.append(el("dt",{},k.replace(/_/g," ")),el("dd",{},value(x)))}return d}
   return document.createTextNode(String(v));
