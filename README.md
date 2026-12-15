@@ -16,7 +16,7 @@ This documentation has been designed for readers who have not previously used a 
 
 This index is offered as a one-time public service. It is large enough to occupy a number of researchers for some time.
 
-The initial public release was made on December 11, 2026. The tagged release, with the hash of the published state, is listed under Releases.
+The initial public release was made on December 15, 2026. The tagged release, with the hash of the published state, is listed under Releases.
 
 Every claim rests on an official source: a statute, a court ruling, a GAO decision, an agency filing or a sworn declaration. Each source was retrieved and hashed: its exact bytes were run through SHA-256, so that any copy can be checked against what was cited. Allegations remain labeled as allegations until a court or official body has ruled.
 
