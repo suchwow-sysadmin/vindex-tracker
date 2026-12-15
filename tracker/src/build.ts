@@ -63,10 +63,6 @@ export function buildIndex(records: Rec[]): string {
     "Generated from the records by `bun run build`. Don't edit this file by hand; edit the records and rebuild.",
     "Definitions of every term are in [GUIDE.md](GUIDE.md).",
     "",
-    "| Type | Count |",
-    "|---|---|",
-    ...KINDS.map(([k, plural]) => `| ${plural} | ${byKind(k).length} |`),
-    "",
   ];
   for (const [k, plural, blurb] of KINDS) {
     const rs = byKind(k);
@@ -90,34 +86,40 @@ export function buildIndex(records: Rec[]): string {
  * tests run the same string. Records whose name matches come first (exact name, then every
  * word of the query starting a word of the name, so "hegseth", "p hegseth" and
  * "Hegseth, Pete" all find Pete Hegseth), then office titles and citations, then every other
- * record that mentions all the query's words. People and institutions lead among equals.
+ * record that mentions all the query's words. A record that names a matched person as an actor
+ * comes right after that person. People match only by name or office, never by a passing
+ * mention, and record IDs quoted inside another record are not searched. People and
+ * institutions lead among equals.
  */
 export const SEARCH_JS = String.raw`
 const KIND_ORDER=["Actor","Violation","Category","Provision","Loophole","Remediation","Decision","Payment","Source"];
 function norm(s){return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g," ").trim()}
 function words(s){return s?s.split(" "):[]}
-function prefixAll(ws,toks){return toks.every(t=>ws.some(w=>w.startsWith(t)))}
+function prefixAll(ws,toks){return toks.every(t=>ws.some(w=>t.length===1||t.length>3?w.startsWith(t):w===t))}
 const PREP=new WeakMap();
 function prep(r){
   let p=PREP.get(r);if(p)return p;
   const d=r.data||{},t=norm(r.title);
   const alt=norm([].concat((d.offices||[]).map(o=>(o.title||"")+" "+(o.body||"")),d.citation||"",d.case_name||"").join(" "));
-  p={t,tw:words(t),aw:words(alt),id:norm(r.id.replace(/^[A-Z]+-/,"")),all:norm(JSON.stringify(r))};PREP.set(r,p);return p;
+  p={t,tw:words(t),aw:words(alt),id:norm(r.id.replace(/^[A-Z]+-/,"")),all:norm(JSON.stringify(r).replace(/\b[A-Z]{2,4}-[a-z0-9][a-z0-9-]*/g," ")),links:[].concat(d.actors||[]).map(a=>a&&a.actor).filter(Boolean)};PREP.set(r,p);return p;
 }
-function score(r,q,toks){
+function score(r,q,toks,named){
   const p=prep(r);let s=-1;
   if(p.t===q||p.id===q)s=1000;
   else if(prefixAll(p.tw,toks))s=500;
   else if(q.length>3&&p.t.includes(q))s=400;
   else if(prefixAll(p.aw,toks))s=250;
   else{const long=toks.filter(t=>t.length>1);const a=" "+p.all+" ";if(long.length&&long.every(t=>a.includes(" "+t+(t.length<4?" ":""))))s=0}
+  if(s===0&&r.kind==="Actor")s=-1;
+  if(named&&s<520&&p.links.some(a=>named.has(a)))s=520;
   if(s>=250&&r.kind==="Actor")s+=50;
   return s;
 }
 function search(rows,query){
   const q=norm(query),toks=words(q);
   if(!toks.length)return rows.slice();
-  return rows.map(r=>[score(r,q,toks),r]).filter(x=>x[0]>=0)
+  const named=new Set(rows.filter(r=>r.kind==="Actor"&&score(r,q,toks)>=500).map(r=>r.id));
+  return rows.map(r=>[score(r,q,toks,named),r]).filter(x=>x[0]>=0)
     .sort((a,b)=>b[0]-a[0]||KIND_ORDER.indexOf(a[1].kind)-KIND_ORDER.indexOf(b[1].kind)||a[1].title.localeCompare(b[1].title))
     .map(x=>x[1]);
 }

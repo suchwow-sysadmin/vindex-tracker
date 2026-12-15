@@ -3,18 +3,6 @@
 Generated from the records by `bun run build`. Don't edit this file by hand; edit the records and rebuild.
 Definitions of every term are in [GUIDE.md](GUIDE.md).
 
-| Type | Count |
-|---|---|
-| Alleged | 76 |
-| Categories | 13 |
-| People and institutions | 145 |
-| Laws | 67 |
-| Loopholes | 24 |
-| Fixes | 1 |
-| Court decisions | 80 |
-| Payments | 28 |
-| Sources | 409 |
-
 ## Alleged
 
 An act by an official, traced to the law it is said to break.

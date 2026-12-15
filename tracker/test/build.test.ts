@@ -69,14 +69,35 @@ describe("record search", async () => {
     ["Department of War", "ACT-us-department-of-war"],
     ["federal bureau of investigation", "ACT-fbi"],
     ["fbi", "ACT-fbi"],
+    ["war", "ACT-us-department-of-war"],
   ])("%p puts %p first", (q, id) => {
     expect(first(q)).toBe(id);
   });
 
-  test("a name search still finds every record that mentions the name", () => {
+  // Records that name a person as an actor, found from the real data rather than a fixed list.
+  const linkedTo = (actorId: string) =>
+    rows
+      .filter((r) => ((r.data as { actors?: { actor: string }[] }).actors ?? []).some((a) => a.actor === actorId))
+      .map((r) => r.id);
+
+  test("a name search lists the person, then every record naming them as an actor", () => {
     const hits = search(rows, "hegseth").map((r) => r.id);
-    const mentions = rows.filter((r) => JSON.stringify(r).toLowerCase().includes("hegseth")).map((r) => r.id);
-    expect(new Set(hits)).toEqual(new Set(mentions));
+    const linked = linkedTo("ACT-pete-hegseth");
+    expect(linked.length).toBeGreaterThan(5);
+    expect(hits[0]).toBe("ACT-pete-hegseth");
+    expect(new Set(hits.slice(1, 1 + linked.length))).toEqual(new Set(linked));
+  });
+
+  test("a person who only mentions the name in passing is not returned", () => {
+    const people = search(rows, "hegseth").filter((r) => (r as { kind?: string }).kind === "Actor");
+    expect(people.map((r) => r.id)).toEqual(["ACT-pete-hegseth"]);
+  });
+
+  test("a record ID inside another record is not a match", () => {
+    // ACT-charles-q-brown-jr cites a source whose ID contains "hegseth"; its text never names him.
+    const brown = rows.find((r) => r.id === "ACT-charles-q-brown-jr");
+    expect(brown).toBeDefined();
+    expect(search(rows, "hegseth").map((r) => r.id)).not.toContain("ACT-charles-q-brown-jr");
   });
 
   test("a short query matches whole words, not letters inside other words", () => {

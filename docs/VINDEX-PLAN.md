@@ -20,7 +20,7 @@ The Supreme Court's emergency "shadow docket" receives the same treatment. Each 
 
 ## Present state
 
-- Records of alleged violations, federal court decisions, payments, officials and institutions, laws, sources, loopholes, categories and remediations. Current counts are given under [All records](INDEX.html). Payments are traced from payer to payee through any intermediaries. No record has yet been verified by a human reviewer.
+- Records of alleged violations, federal court decisions, payments, officials and institutions, laws, sources, loopholes, categories and remediations. Every record is listed under [All records](INDEX.html). Payments are traced from payer to payee through any intermediaries. No record has yet been verified by a human reviewer.
 
 - A validator that rejects any record breaking the rules above, supported by automated tests.
 
