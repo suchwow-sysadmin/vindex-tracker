@@ -6,23 +6,17 @@ The name is the Latin root of *vindicate*. A *vindex* was one who asserted a cla
 
 **[All records may be browsed online](https://suchwow-sysadmin.github.io/vindex-tracker/vindex.html)**, with search and filters, and with no download required. The project home page is at [suchwow-sysadmin.github.io/vindex-tracker](https://suchwow-sysadmin.github.io/vindex-tracker/).
 
-This repository contains only publicly documented facts, statements, legal actions and associated activities, accompanied by citations. It has been placed in GitHub's "archive" mode, under which contributions are not accepted. Further updates are unlikely; any that are made will be published here as new tagged releases. This measure is intended to discourage conduct such as the posting of modified copies.
+This repository contains only publicly documented facts, statements, legal actions and associated activities, accompanied by citations. It has been placed in GitHub's "archive" mode, under which contributions are not accepted. Whether further updates will be made has not been determined; any that are made will be published here as new tagged releases. This measure is intended to discourage conduct such as the posting of modified copies.
 
-The work may be carried forward by others. A copy may be placed in a new repository, confirmed against the hash of the tagged release, and continued from there. The records are plain text, and every citation is re-checked by the build, so the work can be taken up intact without any change being made here.
+The intent is that this index be downloaded, re-verified, and used to support ongoing investigation and research into what has been documented. No claim or conjecture of innocence or guilt is made. There is no association with any other project publicly hosted on this GitHub account. The work may be carried forward by others. A copy may be placed in a new repository, confirmed against the hash of the tagged release, and continued from there. Every claim rests on an official source: a statute, a court ruling, a GAO decision, an agency filing or a sworn declaration.
 
-The intent is that this index be downloaded, re-verified, and used to support ongoing investigation and research into what has been documented. No claim or conjecture of innocence or guilt is made. There is no association with any other project publicly hosted on this GitHub account.
+This documentation has been designed for readers who have not previously used a document repository. The records may be viewed as an Excel workbook or interactively, by opening the file `docs/vindex.html` in any web browser. Specific instructions are provided in the guides listed below. Further assistance with troubleshooting or use may be obtained from freely available AI models, such as Meta's [Llama](https://www.llama.com/) or OpenAI's [gpt-oss](https://github.com/openai/gpt-oss).
 
-This documentation has been designed for readers who have not previously used a document repository. The records may be viewed as an Excel workbook, as a SQL database, or interactively, by opening the file `docs/vindex.html` in any web browser. Specific instructions are provided in the guides listed below. Further assistance with troubleshooting or use may be obtained from freely available AI models, such as Meta's Llama or OpenAI's gpt-oss.
-
-This index is offered as a one-time public service. It is large enough to occupy a number of researchers for some time.
-
-The initial public release was made on December 15, 2026. The tagged release, with the hash of the published state, is listed under Releases.
-
-Every claim rests on an official source: a statute, a court ruling, a GAO decision, an agency filing or a sworn declaration. Each source was retrieved and hashed: its exact bytes were run through SHA-256, so that any copy can be checked against what was cited. Allegations remain labeled as allegations until a court or official body has ruled.
+The initial public release was made on December 15, 2026. Each source was retrieved and hashed: its exact bytes were run through SHA-256, so that any copy can be checked against what was cited. The tagged release, with the hash of the published state, is listed under Releases.
 
 - **Purpose and direction of the project:** [docs/VINDEX-PLAN.md](docs/VINDEX-PLAN.md)
 - **Definitions of all terms:** [docs/GUIDE.md](docs/GUIDE.md)
-- **Every record, with current counts:** [docs/INDEX.md](docs/INDEX.md)
+- **Every record:** [docs/INDEX.md](docs/INDEX.md)
 
 > **Currency of the records:** the records are current as of mid-December 2026.
 
@@ -65,8 +59,6 @@ Other means of access are available.
 - **The spreadsheet is safe to open.** It is a plain `.xlsx` file, a format that cannot contain macros or code. It holds text, links and colors only.
 - **No download is required.** Every record is shown, with search and filters, on the [records page](https://suchwow-sysadmin.github.io/vindex-tracker/vindex.html).
 
-**For data analysis:** the same records are provided as a database file, `docs/vindex.db`. It holds every record, including all sources and full text, and the links between records. It may be loaded into Excel for Windows through **Data → Get Data → From Other Sources → From ODBC**, using the free SQLite ODBC driver.
-
 ## Organization of the repository
 
 ```
@@ -91,9 +83,7 @@ The text files in `tracker/records/` are the master copy. Everything in `docs/` 
 
 ## Contact
 
-Inquiries made in good faith, including those from journalists, researchers, legal professionals and congressional staff, are welcome, and assistance is gladly given. Corrections are accepted when accompanied by a source; each is checked against the cited document before any record is changed. Inquiries may be sent to the maintainer, Laura Ryger, at vindex-tracker@protonmail.com.
-
-Messages that do not concern the substance of the record may not receive a reply.
+Inquiries made in good faith, and corrections accompanied by a source, are welcome at vindex-tracker@protonmail.com.
 
 ## License
 
@@ -101,4 +91,4 @@ All material here, code and records alike, is released under the MIT License (se
 
 ## Disclaimer
 
-VINDEX organizes public records. It does not constitute legal advice, and a record marked *draft* or *cited* has not been reviewed by a person with legal training.
+VINDEX organizes public records. It does not constitute legal advice, and a record marked *draft* or *cited* has not been reviewed by a person with legal training. Allegations are labeled as such until a court or official body has ruled. Prepared with AI assistance; every release is reviewed thoroughly by the maintainer.

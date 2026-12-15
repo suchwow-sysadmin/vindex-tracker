@@ -57,6 +57,4 @@ The records are plain text files, one per record, in [`tracker/records/`](https:
 
 ## Contact
 
-Inquiries made in good faith, including those from journalists, researchers, legal professionals and congressional staff, are welcome, and assistance is gladly given. Corrections are accepted when accompanied by a source; each is checked against the cited document before any record is changed. Inquiries may be sent to the maintainer, Laura Ryger, at vindex-tracker@protonmail.com.
-
-Messages that do not concern the substance of the record may not receive a reply.
+Inquiries made in good faith, and corrections accompanied by a source, are welcome at vindex-tracker@protonmail.com.
