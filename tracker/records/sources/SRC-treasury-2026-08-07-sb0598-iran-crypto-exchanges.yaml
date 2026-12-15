@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-treasury-2026-08-07-sb0598-iran-crypto-exchanges
+title: >-
+  Treasury Sanctions Crypto Exchanges Funding Iran's IRGC and Enabling Illicit Finance (press
+  release sb0598, Aug. 7, 2026)
+url: https://home.treasury.gov/news/press-releases/sb0598
+source_type: government_publication
+publisher: U.S. Department of the Treasury
+published_on: 2026-08-07
+retrieved_on: 2026-12-14
+content_sha256: b527b9c82d2a31c0aa20b4da454fd00342f94644e5208712be213b66a61ddda5
+verification:
+  status: draft

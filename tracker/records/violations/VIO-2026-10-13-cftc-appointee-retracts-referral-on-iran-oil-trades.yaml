@@ -1,0 +1,71 @@
+kind: Violation
+id: VIO-2026-10-13-cftc-appointee-retracts-referral-on-iran-oil-trades
+title: >-
+  A CFTC political appointee reportedly had career staff retract their enforcement referral on
+  billions of dollars in oil trades placed minutes before the President's March 23 Iran post
+date_occurred: 2026-10-13
+branch: executive
+category: CAT-weaponized-justice
+subcategory: >-
+  Political intervention in an enforcement referral concerning trades tied to the President's
+  announcements
+severity: high
+summary: >-
+  Ten senators wrote to the Chairman of the Commodity Futures Trading Commission on November 12,
+  2026 about reporting that Arun Mel Gunewardena, a political appointee who joined the CFTC on March
+  2, 2026, directed career staff to retract a referral to the Division of Enforcement concerning
+  "hundreds of millions in trading shortly before President Trump's March 23, 2026, post on Truth
+  Social" announcing a postponement of strikes on Iran, and then assembled a separate team to
+  analyze the trades, reportedly excluding the analysts who wrote the referral. It is alleged that a
+  political appointee interfered with an enforcement process that could reach people with advance
+  knowledge of the President's decisions. The date is the date the intervention was reported; the
+  date of the intervention itself is not public. No official body has ruled, and the CFTC has not
+  been shown to have answered the senators.
+description: >-
+  Norm at issue. Enforcement referrals by career staff are evaluated by the enforcement division,
+  not withdrawn at the direction of a political appointee, and an agency does not let political
+  staff steer inquiries that may reach the administration's own circle. What the official sources
+  show. The senators' letter of November 12, 2026 states that the March 23, 2026 trading involved
+  "hundreds of millions in trading shortly before President Trump's March 23, 2026, post on Truth
+  Social that indicated negotiations with Iran had progressed over the weekend and there would be a
+  postponement of strikes for five days." It states that "many of us wrote to you urging the CFTC to
+  conduct a 'swift and thorough' investigation" in May 2026 and "To date, we have not received a
+  response to that request." It states that "Since President Trump's second inauguration, the CFTC
+  has already seen an exodus of both senior career Division of Enforcement leadership and staff
+  attorneys." It asks "What precedent, if any, is there for a political appointee or other senior
+  level CFTC official to direct the retraction of an enforcement referral?" and requests that the
+  Commission preserve all related records. What is reported. The letter's account of the
+  intervention rests on Bloomberg's October 13, 2026 report: "According to public reporting, CFTC
+  staff examined the suspicious trading activity and determined that a referral to the Division of
+  Enforcement was warranted. However, Mr. Gunewardena ... reportedly directed career staff to
+  retract the referral. He subsequently assembled a separate team to conduct a new analysis of the
+  trading activity, reportedly excluding the CFTC's career analysts who prepared the original
+  referral." The letter also notes reporting that "CFTC leadership determined a broader review of
+  the trading activity was warranted". Not established. Whether the referral was withdrawn or only
+  modified, on whose authority, and whether the enforcement division's work was delayed or narrowed
+  are not established. No trader has been identified, and no official source in this record ties the
+  trades to any official or associate of the President.
+actors:
+  - actor: ACT-arun-mel-gunewardena
+    role: primary
+defense_claimed: >-
+  As described in the senators' letter, public reporting indicates that CFTC leadership determined a
+  broader review of the trading, including other domestic and international markets, was warranted.
+  Bloomberg reported on October 23, 2026 that Chairman Selig said the enforcement division had been
+  looking into the trading since March 23; that report was not fetched for this record.
+legal_status: alleged
+status: ongoing
+sources:
+  - SRC-senate-2026-11-12-schiff-warnock-letter-cftc-referral
+  - SRC-bloomberg-2026-10-13-cftc-staff-told-to-retract-oil-trades
+notes: >-
+  Draft written 2026-12-14. The senators' letter was read in full through a fetching service;
+  senate.gov refused a direct download (HTTP 403), so it is not yet hashed. Bloomberg returned 403
+  and was not read directly; its account is taken only as the letter quotes it. The intervention
+  itself rests on Bloomberg's reporting, relayed in an official letter. The letter's description of
+  the trading ("hundreds of millions") is used here; larger totals in press reports are not. The
+  Chairman is not listed as an actor; no source shows him directing the retraction. Related loophole
+  to be drafted: nothing requires notice to an inspector general when a political appointee withdraws
+  or overrides a staff enforcement referral.
+verification:
+  status: draft

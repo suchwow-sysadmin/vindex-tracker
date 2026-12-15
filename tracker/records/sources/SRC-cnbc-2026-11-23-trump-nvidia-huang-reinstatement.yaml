@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-cnbc-2026-11-23-trump-nvidia-huang-reinstatement
+title: >-
+  Trump says "I convinced them" on Jensen Huang's reinstatement as Nvidia CEO (CNBC)
+url: https://www.cnbc.com/2026/11/23/trump-nvidia-jensen-huang.html
+source_type: news
+publisher: CNBC
+published_on: 2026-11-23
+retrieved_on: 2026-12-14
+content_sha256: 5f64ff89bd4c091d065cdf5b89872933adccc1ae5ed7ca9ef90fedb46e026415
+verification:
+  status: draft

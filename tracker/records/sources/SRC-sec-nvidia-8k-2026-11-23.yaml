@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-sec-nvidia-8k-2026-11-23
+title: >-
+  NVIDIA Corporation Form 8-K, Item 5.02, reinstatement of Jen-Hsun Huang (filed Nov. 23, 2026)
+url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm
+source_type: government_publication
+publisher: >-
+  NVIDIA Corporation, filed with the U.S. Securities and Exchange Commission
+published_on: 2026-11-23
+retrieved_on: 2026-12-14
+content_sha256: 8ef5ac93b68da6acbbfd34e2ecf5538c93c7dbdc17214264881c8bf5fe8795ca
+verification:
+  status: draft

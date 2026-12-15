@@ -1,0 +1,14 @@
+kind: Source
+id: SRC-sec-nvidia-ex99-2026-11-23-huang-reinstated
+title: >-
+  "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director" (Exhibit 99.1 to Form
+  8-K, Nov. 23, 2026)
+url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm
+source_type: government_publication
+publisher: >-
+  NVIDIA Corporation, filed with the U.S. Securities and Exchange Commission
+published_on: 2026-11-23
+retrieved_on: 2026-12-14
+content_sha256: 987e2926ec9e587c1e0543b56e73b24679a29fd2bf25fa3b0ad797bc2bfe10e2
+verification:
+  status: draft

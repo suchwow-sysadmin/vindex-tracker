@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-sec-nvidia-10q-2026-12-09
+title: >-
+  NVIDIA Corporation Form 10-Q for quarter ended Oct. 25, 2026 (filed Dec. 9, 2026)
+url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
+source_type: government_publication
+publisher: >-
+  NVIDIA Corporation, filed with the U.S. Securities and Exchange Commission
+published_on: 2026-12-09
+retrieved_on: 2026-12-14
+content_sha256: 6969bef0751f8d79c66f8c8342c2e47f77b6d109c98081949d3e0e9bde6cc04d
+verification:
+  status: draft

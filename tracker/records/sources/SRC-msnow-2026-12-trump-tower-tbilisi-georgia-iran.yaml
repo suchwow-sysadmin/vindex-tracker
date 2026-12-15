@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-msnow-2026-12-trump-tower-tbilisi-georgia-iran
+title: >-
+  Trump Tower Tbilisi: a Trump licensing deal in Georgia amid the Iran war (MS NOW, Ilya Marritz and
+  David Rohde)
+url: https://www.ms.now/news/trump-tower-tbilisi-georgia-iran
+source_type: news
+publisher: MS NOW
+retrieved_on: 2026-12-14
+content_sha256: aa894e7b7cdf700d10b4997068b63389cf47dfe17c5c834901979a4237e743bf
+verification:
+  status: draft

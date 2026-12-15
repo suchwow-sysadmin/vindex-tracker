@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title and page.title != site.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<script>try{var t=localStorage.getItem("vindex-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+  :root { --bg:#f7f7fa; --ink:#282a36; --muted:#5c6070; --line:#e1e1e8; --accent:#a3226e; --card:#ffffff; --code:#ecebf1; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#282a36; --ink:#f8f8f2; --muted:#9aa5ce; --line:#44475a; --accent:#ff79c6; --card:#323544; --code:#44475a; }
+  }
+  :root[data-theme="dark"] { --bg:#282a36; --ink:#f8f8f2; --muted:#9aa5ce; --line:#44475a; --accent:#ff79c6; --card:#323544; --code:#44475a; }
+  * { box-sizing: border-box; }
+  .theme { font:inherit; font-size:14px; background:none; border:1px solid var(--line); border-radius:6px; color:var(--muted); padding:2px 10px; cursor:pointer; }
+  .theme:hover { color:var(--accent); border-color:var(--accent); }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, "Helvetica Neue", Arial, sans-serif; }
+  header { border-bottom:1px solid var(--line); }
+  .bar { max-width:860px; margin:0 auto; padding:14px 20px; display:flex; flex-wrap:wrap; gap:6px 22px; align-items:baseline; }
+  .brand { font-weight:700; letter-spacing:.08em; color:var(--ink); text-decoration:none; margin-right:auto; }
+  nav a { color:var(--muted); text-decoration:none; font-size:15px; }
+  nav a:hover, nav a.on { color:var(--accent); }
+  main { max-width:860px; margin:0 auto; padding:28px 20px 64px; }
+  h1 { font-size:2.1em; line-height:1.2; margin:.2em 0 .5em; letter-spacing:-.01em; }
+  h2 { font-size:1.35em; margin:2em 0 .5em; padding-top:.4em; border-top:1px solid var(--line); }
+  h3 { font-size:1.1em; margin:1.6em 0 .4em; }
+  a { color:var(--accent); }
+  code { background:var(--code); padding:.1em .35em; border-radius:4px; font-size:.88em; overflow-wrap:anywhere; }
+  pre { background:var(--code); padding:14px 16px; border-radius:8px; overflow-x:auto; }
+  pre code { background:none; padding:0; }
+  table { border-collapse:collapse; width:100%; margin:1em 0; font-size:.94em; display:block; overflow-x:auto; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--code); }
+  img { max-width:100%; height:auto; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px,1fr)); gap:14px; margin:1.4em 0 1em; }
+  .card { display:block; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px; text-decoration:none; color:var(--ink); }
+  .card:hover { border-color:var(--accent); }
+  .card b { display:block; color:var(--accent); font-size:1.05em; margin-bottom:4px; }
+  .card span { color:var(--muted); font-size:.93em; line-height:1.5; }
+  @media print {
+    :root, :root[data-theme] { --bg:#fff; --ink:#000; --muted:#333; --line:#bbb; --accent:#000; --card:#fff; --code:#f2f2f2; }
+    header nav, .cards, .theme { display:none; }
+    main a[href^="http"]::after { content:" (" attr(href) ")"; font-size:.85em; color:#333; overflow-wrap:anywhere; }
+  }
+  footer { max-width:860px; margin:0 auto; padding:24px 20px 40px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <a class="brand" href="{{ '/' | relative_url }}">VINDEX</a>
+  <nav>
+    <a href="{{ '/vindex.html' | relative_url }}">Browse records</a> ·
+    <a href="{{ '/vindex.xlsx' | relative_url }}">Spreadsheet</a> ·
+    <a href="{{ '/GUIDE.html' | relative_url }}" {% if page.url == '/GUIDE.html' %}class="on"{% endif %}>Guide</a> ·
+    <a href="{{ '/INDEX.html' | relative_url }}" {% if page.url == '/INDEX.html' %}class="on"{% endif %}>All records</a> ·
+    <a href="{{ '/VINDEX-PLAN.html' | relative_url }}" {% if page.url == '/VINDEX-PLAN.html' %}class="on"{% endif %}>About</a>
+  </nav>
+  <button id="theme" class="theme" type="button">Light mode</button>
+</div></header>
+<main>
+{{ content }}
+</main>
+<footer>
+  VINDEX organizes public records. It is not legal advice. Records marked <em>draft</em> or <em>cited</em> have not been reviewed by a person with legal training.
+  · <a href="https://github.com/suchwow-sysadmin/vindex-tracker">Source on GitHub</a> · MIT License
+</footer>
+<script>(function(){var b=document.getElementById("theme"),r=document.documentElement;function cur(){return r.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}function lab(){var n=cur()==="dark"?"light":"dark";b.textContent=n==="light"?"Light mode":"Dark mode";b.setAttribute("aria-label","Switch to "+n+" mode")}b.onclick=function(){var n=cur()==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("vindex-theme",n)}catch(e){}lab()};lab()})();</script>
+</body>
+</html>

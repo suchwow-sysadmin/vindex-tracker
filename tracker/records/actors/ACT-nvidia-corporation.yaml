@@ -1,0 +1,12 @@
+kind: Actor
+id: ACT-nvidia-corporation
+name: NVIDIA Corporation
+actor_type: company
+sources:
+  - SRC-sec-nvidia-10q-2026-12-09
+  - SRC-hsgac-psi-2026-12-07-blumenthal-letter-nvidia-ballroom
+notes: >-
+  Named in the cited Senate letter as the donor of $25,000,000 to the White House ballroom project,
+  and in its own SEC filings as the subject of federal and state investigations.
+verification:
+  status: draft

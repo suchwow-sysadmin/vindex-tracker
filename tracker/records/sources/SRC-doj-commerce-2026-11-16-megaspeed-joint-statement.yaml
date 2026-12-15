@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-doj-commerce-2026-11-16-megaspeed-joint-statement
+title: >-
+  Joint Statement from Department of Commerce and Department of Justice on Megaspeed Investigation
+  (Nov. 16, 2026)
+url: https://www.justice.gov/opa/media/1472536/dl
+source_type: government_publication
+publisher: U.S. Department of Justice
+published_on: 2026-11-16
+retrieved_on: 2026-12-14
+content_sha256: b4113d688a02f682d82ceae2ed339a1ccdbe91783ec833ec89e2fe9f2d8a7e9b
+verification:
+  status: draft

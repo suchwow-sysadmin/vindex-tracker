@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-ofac-sdn-ivanishvili
+title: >-
+  OFAC Sanctions List Search, SDN entry for Bidzina Ivanishvili (program RUSSIA-EO14024; list as
+  updated Dec. 10, 2026)
+url: https://sanctionssearch.ofac.treas.gov/Details.aspx?id=52393
+source_type: government_publication
+publisher: U.S. Department of the Treasury, Office of Foreign Assets Control
+retrieved_on: 2026-12-14
+content_sha256: 5a3c49b303fa4ebb0df8678592e88ffd50c0cbe01f61ae3b91fc906305c4778f
+verification:
+  status: draft

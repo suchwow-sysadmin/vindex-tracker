@@ -1,0 +1,21 @@
+kind: Payment
+id: PAY-2025-10-09-nvidia-to-trust-for-the-national-mall-ballroom
+payer: ACT-nvidia-corporation
+payee: ACT-trust-for-the-national-mall
+amount: 5000000
+currency: USD
+amount_note: >-
+  Contribution instructions enclosed with the Dec. 7, 2026 Senate letter (Bates NV-PSI-000001)
+  state "Donor/Company Name: NVIDIA Corporation", "Approximate Date of Transfer: 10/9/2025" and
+  "Amount: $5,000,000".
+purpose: White House Ballroom
+basis: official_disclosure
+sources:
+  - SRC-hsgac-psi-2026-12-07-blumenthal-letter-nvidia-ballroom
+notes: >-
+  The date is the "approximate date of transfer" on the instructions form, not a confirmed transfer
+  date. The letter states NVIDIA "initially committed $5 million ... on October 7, 2025" and decided
+  on a second $20 million payment "around November 1, 2025". The source was read in full through a
+  fetching service; senate.gov refused a direct download, so the bytes are not yet hashed.
+verification:
+  status: draft

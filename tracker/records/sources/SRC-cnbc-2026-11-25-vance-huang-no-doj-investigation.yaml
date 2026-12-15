@@ -1,0 +1,12 @@
+kind: Source
+id: SRC-cnbc-2026-11-25-vance-huang-no-doj-investigation
+title: >-
+  Vance says he was assured Jensen Huang was not under DOJ investigation (CNBC)
+url: https://www.cnbc.com/2026/11/25/vance-jensen-huang-nvidia-doj-investigation.html
+source_type: news
+publisher: CNBC
+published_on: 2026-11-25
+retrieved_on: 2026-12-14
+content_sha256: 5a08476d98400bc6cec4cae3352a5fd9b91836753797efaef41f426093bdf9d0
+verification:
+  status: draft

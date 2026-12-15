@@ -1,0 +1,13 @@
+kind: Source
+id: SRC-house-fsc-dem-2026-12-11-waters-letter-sec-nvidia
+title: >-
+  Letter from Ranking Member Maxine Waters to SEC Chairman Paul S. Atkins regarding NVIDIA's
+  reinstatement of Jensen Huang (Dec. 11, 2026)
+url: https://democrats-financialservices.house.gov/UploadedFiles/12.11.26_Ltr_to_SEC_re_NVIDIAf.pdf
+source_type: government_publication
+publisher: U.S. House Committee on Financial Services (Minority)
+published_on: 2026-12-11
+retrieved_on: 2026-12-14
+content_sha256: ab88d54ba30dbc56a669d913e6b974c887f9544e266ed6cf34e1d14c33012d38
+verification:
+  status: draft

@@ -1,0 +1,79 @@
+kind: Violation
+id: VIO-2025-11-01-nvidia-ballroom-donation-solicited-during-china-export-review
+title: >-
+  The White House solicited $25 million from NVIDIA for the President's ballroom while reviewing
+  NVIDIA's China export rules; H200 sales to China were approved five weeks after the second payment
+date_occurred: 2025-11-01
+branch: executive
+category: CAT-conflicts-of-interest
+subcategory: >-
+  Solicitation of private funds for a presidential project from a company with matters pending
+  before the administration
+severity: critical
+summary: >-
+  According to the Ranking Member of the Senate Permanent Subcommittee on Investigations, NVIDIA
+  committed $5 million to the White House ballroom on October 7, 2025 and a further $20 million
+  around November 1, 2025, and its chief executive testified that the donation was solicited by
+  "someone from the White House" while the administration was reviewing the export policies that
+  govern NVIDIA's sales to China. Five weeks after the second payment, the President announced that
+  NVIDIA could sell H200 chips to China, with the federal government taking a 25 percent cut. The
+  Ranking Member wrote that the sequence "bears every hallmark of a pay-to-play scheme." It is
+  alleged that official action on export controls was exchanged for a contribution to the President's
+  project. If established, solicitation of a payment in return for official action is bribery, which
+  Article II, section 4 names as a ground for impeachment. No court or official body has found an
+  exchange.
+description: >-
+  What the official sources show. Sen. Richard Blumenthal's letter of December 7, 2026 to Jensen
+  Huang states that "Records obtained by the Subcommittee indicate that NVIDIA initially committed $5
+  million to the White House Ballroom project on October 7, 2025" and that "around November 1, 2025,
+  NVIDIA decided to make a second, $20 million payment." The enclosed contribution instructions,
+  headed "President Donald J. Trump Ballroom - The White House", name "NVIDIA Corporation" as donor,
+  list amounts of $5,000,000 and $20,000,000 with approximate transfer dates of 10/9/2025 and
+  11/1/2025, and give the purpose as "White House Ballroom"; payment is directed to the Trust for the
+  National Mall. The letter states that Mr. Huang acknowledged in a December 1, 2026 transcribed
+  interview that the administration solicited the money, that he testified it was solicited by
+  "someone from the White House", that the solicitation "occurred at the same time the
+  Administration was reviewing the very export policies that govern NVIDIA's sales to China", and
+  that NVIDIA "requested that its donation be kept anonymous." The letter states that "Just five
+  weeks after that second payment, the President announced that NVIDIA could sell its advanced H200
+  chips to China (with the federal government taking a 25 percent cut)", citing Reuters, and that
+  Mr. Huang testified the White House gave him guidance before that testimony, "including a reminder
+  to be 'thoughtful.'" The President's OGE Form 278e for 2025 reports, in Part 7, a purchase of
+  NVIDIA stock on August 18, 2025 in the amount of $5,000,001 to $25,000,000 (transaction 1627,
+  page 368); the same page reports same-day purchases of other large companies in the same and lower
+  ranges, so the filing shows a broad portfolio purchase rather than a purchase of NVIDIA alone. What
+  is alleged. The letter asks "whether, in exchange for NVIDIA's Ballroom contribution, the
+  Administration offered or traded favorable treatment either for you or for NVIDIA, including on
+  matters vital to America's national security." Not established. Who solicited the donation, what
+  was said, and whether any official action was conditioned on it are not established; the
+  Subcommittee requested those records by January 4, 2027. The transcript of the December 1, 2026
+  interview was not obtained from an official source. The H200 announcement is cited here only
+  through the letter.
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-nvidia-corporation
+    role: enabling
+provisions:
+  - PROV-const-art2-s4
+payments:
+  - PAY-2025-10-09-nvidia-to-trust-for-the-national-mall-ballroom
+  - PAY-2025-11-01-nvidia-to-trust-for-the-national-mall-ballroom
+defense_claimed: >-
+  NVIDIA has described the payment as a "voluntary donation" and a "purely charitable contribution"
+  (letter of December 16, 2025 to Sen. Warren, as quoted in the December 7, 2026 Senate letter).
+legal_status: alleged
+status: ongoing
+sources:
+  - SRC-hsgac-psi-2026-12-07-blumenthal-letter-nvidia-ballroom
+  - SRC-oge-278e-trump-annual-2025
+notes: >-
+  Draft written 2026-12-14. The Senate letter was read in full, with its enclosures, through a
+  fetching service; senate.gov refused a direct download (HTTP 403), so the source is not yet hashed.
+  The OGE entry was checked by eye on a rendered image of page 368 of the hashed 278e. Related
+  records: VIO-2025-10-20-ballroom-paid-with-donated-funds-outside-appropriations (the ballroom's
+  funding) and VIO-2026-11-22-white-house-assurances-secure-nvidia-ceo-reinstatement (the 2026
+  reinstatement). The NVIDIA December 16, 2025 letter to Sen. Warren is quoted only through the
+  Senate letter.
+verification:
+  status: draft

@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+
+# Dependencies and caches
+node_modules/
+.cite-cache/
+
+# Generated database (rebuild with: cd tracker && bun run build)
+*.db
+*.sqlite
+*.sqlite3
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Published for GitHub Pages (the database download)
+!docs/vindex.db
+
+# Never committed
+repomix-output*
+HANDOFF*.md

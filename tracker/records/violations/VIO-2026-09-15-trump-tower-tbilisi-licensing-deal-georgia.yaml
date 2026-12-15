@@ -1,0 +1,85 @@
+kind: Violation
+id: VIO-2026-09-15-trump-tower-tbilisi-licensing-deal-georgia
+title: >-
+  The President's business licensed the Trump name to a $2 billion tower in Tbilisi, Georgia,
+  promoted by the Georgian government during the U.S. war with Iran, on land bought from the family
+  foundation of a U.S.-sanctioned oligarch
+date_occurred: 2026-09-15
+branch: executive
+category: CAT-emoluments
+subcategory: >-
+  Foreign business dealings of the President's company (norm breach; no foreign-state
+  payer shown)
+severity: high
+summary: >-
+  The Trump Organization, in which the President retains his ownership stake, agreed in April
+  2026 to license the Trump name to Trump Tower Tbilisi, the centerpiece of a $2 billion development
+  in Georgia. On September 15, 2026 the Prime Minister of Georgia presented the project with Trump
+  Organization executives and stated that the Government of Georgia "will continue to firmly support
+  such projects." MS NOW reports that some of the land was bought from a foundation controlled by the
+  family of Bidzina Ivanishvili, whom the United States sanctioned in December 2024 and who remains on
+  the Treasury sanctions list, and that the deal was announced less than two months after the United
+  States went to war with Iran, while Georgian trade with Iran was rising sharply. It is alleged that
+  the President's business took on a foreign venture that conflicts with U.S. national-security
+  policy. No payment by a foreign government is shown, and no Iranian money is reported in the
+  project. No court or official body has ruled.
+description: >-
+  Norm at issue. The Foreign Emoluments Clause reaches payments from foreign states; the
+  sources reviewed show no payment by the Georgian state, so this record is filed as a breach of the
+  norm that a sitting President does not hold business ties with foreign governments' favored
+  partners while setting policy toward those governments. Laundering is not alleged here and is not
+  stated as fact. What the official sources show. The Government of Georgia's press service reports
+  that Prime Minister Irakli Kobakhidze addressed the September 15, 2026 presentation of Trump Tower
+  Tbilisi, a "2 billion USD investment", alongside the Minister of Economy, Eric Trump and another
+  Trump Organization executive vice-president, and that he said the Government of Georgia "will
+  continue to firmly support such projects and every investor." The Department of State designated
+  Bidzina Ivanishvili, founder of Georgia's ruling party, on December 27, 2024 "for undermining the
+  democratic and Euro-Atlantic future of Georgia for the benefit of the Russian Federation", and
+  Treasury's sanctions list still carried him under program RUSSIA-EO14024 as of December 10, 2026.
+  Treasury on August 7, 2026 designated SHPS Shelbit, a "Republic of Georgia-based company", for
+  moving digital assets to and from addresses of Iran's Islamic Revolutionary Guard Corps. What is
+  reported. MS NOW reports that the Trump Organization announced the deal in April 2026, "less than
+  two months after the U.S. plunged into war with Iran"; that the president "has retained his
+  ownership stake" in the Trump Organization; that when the deal was announced some of the land "was
+  still held by a foundation controlled by the Ivanishvili family", with the sale to a company of the
+  developers Levan and Samson Pkhakadze finalized in July 2026; that Georgian exports to Iran rose
+  more than 500 percent in 2026 through October, citing the National Statistics Office of Georgia;
+  and that partners in the project have business ties to Russia. MS NOW quotes Sen. Richard
+  Blumenthal: "There are highly credible reports that indicate that Georgia has become, in effect, a
+  channel of potential technology to Iran." MS NOW also reports "There is no indication that Iranian
+  money has come anywhere near the project." Not established. The licensing fee and its payers are
+  not public; MS NOW reports they will not be known until the President's financial disclosure is
+  released in 2027. Whether any Georgian state entity is a party to or a payer under the deal is not
+  shown. No official source in this record ties the project to Iran.
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-trump-organization
+    role: enabling
+loopholes:
+  - LOOP-emoluments-enforcement
+defense_claimed: "A Trump Organization spokesperson, as reported by MS NOW: the company 'operates
+  completely separate from the presidency and complies fully with all applicable ethics and
+  conflict-of-interest laws.' The President, in a CBS '60 Minutes' interview quoted by MS NOW: 'My
+  sons run the company. It's hard to say to them, Don't do anything anymore for four years because
+  I'm president.' The developer Archi, as reported by MS NOW: 'Trump Tower Tbilisi is a private
+  commercial real estate development driven solely by business and investment objectives.'"
+legal_status: alleged
+status: ongoing
+sources:
+  - SRC-govge-2026-09-15-pm-trump-tower-tbilisi-presentation
+  - SRC-state-2024-12-27-ivanishvili-designation
+  - SRC-ofac-sdn-ivanishvili
+  - SRC-treasury-2026-08-07-sb0598-iran-crypto-exchanges
+  - SRC-msnow-2026-12-trump-tower-tbilisi-georgia-iran
+notes: "Draft written 2026-12-14. The Government of Georgia page could not be fetched from this
+  network (connection timed out twice); its quoted text comes from a search-index excerpt and must be
+  fetched and hashed before this record moves past draft. The April 2026 announcement, the retained
+  ownership stake, the land chain of title, the Georgian export figures and every quotation of the
+  President, the Trump Organization, Archi and Sen. Blumenthal rest on MS NOW alone. Filed under
+  CAT-emoluments as a foreign business dealing; no Emoluments Clause provision is cited because no
+  foreign-state payer is shown. Re-file as an emoluments violation if the 2027 OGE Form 278e or
+  another official source shows a payment from a foreign state or state-controlled entity. Eric
+  Trump is not listed as an actor; he holds no federal office."
+verification:
+  status: draft

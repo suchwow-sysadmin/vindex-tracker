@@ -1,0 +1,94 @@
+kind: Violation
+id: VIO-2026-11-22-white-house-assurances-secure-nvidia-ceo-reinstatement
+title: White House staff assured NVIDIA's board that the government had no evidence against Jensen
+  Huang and no national security concern, while a federal criminal investigation of Megaspeed was
+  open; the President took credit for the reinstatement
+date_occurred: 2026-11-22
+branch: executive
+category: CAT-conflicts-of-interest
+subcategory: Executive intervention in the governance of a private company under federal investigation
+severity: high
+summary: On November 22, 2026 NVIDIA's board reinstated Jensen Huang as President and CEO, eleven
+  days after accepting his resignation. NVIDIA's Form 10-Q states that the board "received, through
+  outside legal counsel, assurances from senior White House staff, that the USG had no evidence that
+  Mr. Huang had violated any laws and that the USG would not have any national security concerns if
+  Mr. Huang was reinstated." Six days earlier, the Departments of Commerce and Justice had stated
+  that the Department of Justice "took the lead role in the criminal investigation of Megaspeed",
+  the company at the center of the matter, and the same 10-Q discloses a December 2025 grand jury
+  subpoena concerning Megaspeed. The President told CNBC "I made the deal." It is alleged that
+  senior officials used the authority of the government to vouch for a private executive in a matter
+  under active federal investigation, in a company in which the President reportedly holds a large
+  investment. No court, inspector general or other official body has ruled.
+description: Norm at issue. No statute in the sources reviewed forbids the White House from speaking
+  to a company's board. The record concerns the norm that the government does not vouch for the
+  legal standing of a private person, or pre-empt the outcome of a pending inquiry, while its own
+  agencies are investigating the matter, and the norm against officials acting in matters in which
+  they hold a financial interest. What the official sources show. NVIDIA's November 23, 2026 press
+  release, filed with the SEC as Exhibit 99.1 to Form 8-K, states that "the Board received input
+  from senior levels of the United States government, and based on that input, the Board is
+  confident that Mr. Huang's reinstatement poses no national security risk." NVIDIA's Form 10-Q,
+  filed December 9, 2026, states that the board reinstated Mr. Huang on November 22, 2026 and
+  received, through outside legal counsel, "assurances from senior White House staff, that the USG
+  had no evidence that Mr. Huang had violated any laws and that the USG would not have any national
+  security concerns if Mr. Huang was reinstated to his prior positions with NVIDIA." The same 10-Q
+  states that "in December 2025, the U.S. Attorney's Office for the Northern District of California
+  served NVIDIA with a grand jury subpoena seeking information concerning Megaspeed and related
+  entities and individuals", and that the SEC, the Departments of Justice and Commerce and multiple
+  state authorities "are investigating matters related to Megaspeed, or other former or current
+  NVIDIA customers, export control compliance, Mr. Huang's relationships, decisions, and actions",
+  among other matters. The joint Commerce and Justice statement of November 16, 2026 states that
+  Commerce opened an investigation of Megaspeed in 2024, that Commerce agents interviewed Megaspeed's
+  CEO Alice Huang in June 2025, and that "the Department of Justice took the lead role in the
+  criminal investigation of Megaspeed." What is reported. CNBC reports the President saying on
+  November 23, 2026 "I convinced them" and "I made the deal", that "we gave them assurances, at least
+  with everything we know", and, asked what the Attorney General had told him, "They did a pretty
+  good investigation, and they felt that he, himself, was exonerated." CNBC later reports him saying
+  "I've been speaking to the board directly and indirectly" and "Basically, I was represented at the
+  board." CNBC reports the Vice President saying on November 25, 2026 that he "was told by the
+  Department of Justice and multiple officials in our national security apparatus that he was under
+  no investigation", and reports Mr. Huang's account, given in a closed congressional hearing, that
+  the Vice President told him the administration would assure the board his return "does not pose a
+  national security risk." Rep. Maxine Waters, Ranking Member of the House Committee on Financial
+  Services, wrote to the SEC on December 11, 2026 that the board's decision was made "due in part to
+  an intense pressure campaign by the President of the United States", that NVIDIA stock is
+  "reportedly among his largest holdings", and asked the Commission to investigate. Not established.
+  The 10-Q does not name the White House staff who gave the assurances or say whether they were in
+  writing. Whether Mr. Huang personally was a subject of any federal investigation on November 22,
+  2026, and the size of the President's holdings, are not established by an official source in this
+  record. The Vice President's statement and the 10-Q's description of investigations of "Mr.
+  Huang's relationships, decisions, and actions" as of December 9, 2026 have not been reconciled by
+  any official source.
+actors:
+  - actor: ACT-donald-j-trump
+    role: primary
+  - actor: ACT-jd-vance
+    role: enabling
+defense_claimed: "The President, as reported by CNBC on November 23, 2026: 'And we gave them
+  assurances, at least with everything we know. We believe he's fine. He's absolutely fine.' The
+  Vice President, as reported by CNBC on November 25, 2026: 'I was told by the Department of Justice
+  and multiple officials in our national security apparatus that he was under no investigation',
+  and 'We received the assurances that he was not under any significant — he was under no
+  investigation — and the accusations against him were based on anonymous reporting, not on actual
+  evidence.'"
+legal_status: alleged
+status: ongoing
+sources:
+  - SRC-sec-nvidia-10q-2026-12-09
+  - SRC-sec-nvidia-8k-2026-11-23
+  - SRC-sec-nvidia-ex99-2026-11-23-huang-reinstated
+  - SRC-doj-commerce-2026-11-16-megaspeed-joint-statement
+  - SRC-house-fsc-dem-2026-12-11-waters-letter-sec-nvidia
+  - SRC-cnbc-2026-11-23-trump-nvidia-huang-reinstatement
+  - SRC-cnbc-2026-11-25-vance-huang-no-doj-investigation
+  - SRC-cnbc-2026-12-11-waters-sec-huang-reinstatement
+notes: "Draft written 2026-12-14 from fetched, hashed sources. The assurances, the grand jury
+  subpoena, the list of investigating agencies and the Megaspeed criminal investigation rest on
+  NVIDIA's SEC filings and the Commerce-Justice joint statement. All quotations of the President and
+  Vice President are from CNBC, secondary; no transcript was obtained. Mr. Huang's account of the
+  Vice President's role comes from a closed hearing and is reported by CNBC only. The Vice President
+  is listed as enabling on that report and his own statements; the 10-Q names no official. The
+  President's NVIDIA holdings rest on Rep. Waters' letter, which cites press reporting; his OGE Form
+  278e was not obtained. Related matters not recorded here: Commerce's handling of export-control
+  enforcement against Megaspeed, and the Entity List designation of November 23, 2026."
+verification:
+  status: draft

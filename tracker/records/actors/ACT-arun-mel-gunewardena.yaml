@@ -1,0 +1,15 @@
+kind: Actor
+id: ACT-arun-mel-gunewardena
+name: Arun Mel Gunewardena
+actor_type: person
+offices:
+  - title: Senior Adviser to the Chairman
+    body: Commodity Futures Trading Commission
+    branch: executive
+sources:
+  - SRC-senate-2026-11-12-schiff-warnock-letter-cftc-referral
+notes: >-
+  Described in the cited Senate letter as a "political appointee who joined the CFTC on March 2,
+  2026". The title "senior adviser" to Chairman Selig comes from Bloomberg's reporting.
+verification:
+  status: draft
