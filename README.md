@@ -32,7 +32,7 @@ Every alleged violation carries three labels, which should be read before the cl
 
 | Label | Question answered | Values |
 |---|---|---|
-| **verification** | Has the record been checked? | draft · cited · verified (*verified* may be set only by a named reviewer) |
+| **verification** | Has the record been checked? | draft · cited · verified (no record is marked *verified*) |
 | **legal status** | By whom has the conduct been alleged or found to be a violation? | alleged · contested · found by official body · found by court · found by court, precedent later overruled |
 | **status** | Is the conduct continuing? | ongoing · resolved · contested · ignored |
 
@@ -68,7 +68,7 @@ docs/                  material for readers
   vindex.xlsx          the spreadsheet (generated)
   INDEX.md             every record by type (generated)
   GUIDE.md             definitions and rules
-  VINDEX-PLAN.md       one-page overview and roadmap
+  VINDEX-PLAN.md       one-page overview
 tracker/               the record itself
   records/             one plain-text file per record, the master copy
     violations/  decisions/  actors/  provisions/  sources/
@@ -91,4 +91,4 @@ All material here, code and records alike, is released under the MIT License (se
 
 ## Disclaimer
 
-VINDEX organizes public records. It does not constitute legal advice, and a record marked *draft* or *cited* has not been reviewed by a person with legal training. Allegations are labeled as such until a court or official body has ruled. Prepared with AI assistance; every release is reviewed thoroughly by the maintainer. Records have been spot-checked against their sources.
+VINDEX organizes public records. It does not constitute legal advice, and no record has been reviewed by a person with legal training. Allegations are labeled as such until a court or official body has ruled. Prepared with AI assistance; every release is reviewed thoroughly by the maintainer. Records have been spot-checked against their sources.

@@ -34,7 +34,7 @@ Each alleged violation carries three separate labels, because they answer differ
 
 - **draft**: written but not yet checked. It is a lead, not a finding.
 - **cited**: the quoted law has been confirmed by software to match the official text, or the source has been retrieved and hashed.
-- **verified**: the record has been checked by a named human reviewer. This status is never set by software.
+- **verified**: reserved for a record checked by a named human reviewer. No record carries it, and software never sets it.
 
 **2. By whom has the conduct been alleged or found to be a violation?** (`legal_status`)
 
@@ -53,7 +53,7 @@ Each alleged violation carries three separate labels, because they answer differ
 
 ## Other terms
 
-- **Severity**: critical, high, medium, or low. This is the recorder's assessment of the seriousness of the act, and may be revised by a reviewer.
+- **Severity**: critical, high, medium, or low. This is the recorder's assessment of the seriousness of the act, and may be revised.
 
 - **Primary or enabling actor**: the primary actor committed the act. An enabling actor made it possible, for example by carrying out an order.
 

@@ -10,7 +10,7 @@ The Supreme Court's emergency "shadow docket" receives the same treatment. Each 
 
 - **Sources are hashed.** Each source was saved and fingerprinted (SHA-256), so that any copy can be checked against what was cited.
 
-- **Verification is performed by people, not software.** Software checks citations against primary text only: the Constitution, the U.S. Code and the case reports. A record may be marked verified only by a named human reviewer.
+- **Software checks citations, not conduct.** Software checks citations against primary text only: the Constitution, the U.S. Code and the case reports. Software never marks a record verified.
 
 - **Allegations are labeled as allegations.** Each record states whether a court or official body has found a violation, or whether the matter remains alleged (called unlawful or improper on the record by a named member of Congress, party to a legal proceeding or organization) or contested (pending before a federal court). The actor's own defense is recorded alongside the claim.
 
@@ -27,11 +27,3 @@ The Supreme Court's emergency "shadow docket" receives the same treatment. Each 
 - A citation checker that fetches the primary text of each law and confirms that the quotation matches. Every cited law passes.
 
 - A public, read-only site, a spreadsheet and a database, all rebuilt from the records.
-
-## Roadmap
-
-1. **Foundation** (complete). Data model, evidence rules, citation checking.
-
-2. **Review and growth.** Draft records are promoted to verified by legal reviewers. State law and the military code are added as citable provisions.
-
-3. **Transfer.** Ownership passes to an organization able to maintain the record over the long term.

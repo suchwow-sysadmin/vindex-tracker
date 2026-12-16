@@ -21,7 +21,7 @@ Every alleged violation carries three labels, which should be read before the cl
 
 | Label | Question answered | Values |
 |---|---|---|
-| **verification** | Has the record been checked? | draft · cited · verified (*verified* may be set only by a named reviewer) |
+| **verification** | Has the record been checked? | draft · cited · verified (no record is marked *verified*) |
 | **legal status** | By whom has the conduct been alleged or found to be a violation? | alleged · contested · found by official body · found by court · found by court, precedent later overruled |
 | **status** | Is the conduct continuing? | ongoing · resolved · contested · ignored |
 
@@ -33,7 +33,7 @@ A record marked *found by court* or *found by official body* names the ruling or
 
 - **No source, no record.** Every claim rests on an official source: a statute, a court ruling, a GAO decision, an agency filing or a sworn declaration.
 - **Sources are hashed.** Each source was saved and fingerprinted (SHA-256), so that any copy can be checked against what was cited.
-- **Verification is performed by people, not software.** Every quoted law is checked by software against its official text. A record may be marked verified only by a named reviewer.
+- **Software checks citations, not conduct.** Every quoted law is checked by software against its official text. Software never marks a record verified; no record is marked verified.
 - **Citations follow Bluebook form.** A citation to the Constitution, a statute or a case is assembled from its parts (article, section and clause; title and section; volume, reporter, page and year), and any citation that departs from its parts is rejected by `bun run check`. Citations to court decisions are entered in Bluebook form but are not checked by software. A correctly formed citation identifies the law a record invokes; it is not a finding that the law was broken, and a record remains an allegation unless its legal status states otherwise. A record of a breached norm may carry no legal citation, since a norm is not a law.
 - **Allegations remain allegations** until a court or official body has ruled.
 - **The other side is recorded.** Every alleged violation includes the official's stated defense, in the official's own words.
