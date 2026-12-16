@@ -91,4 +91,4 @@ All material here, code and records alike, is released under the MIT License (se
 
 ## Disclaimer
 
-VINDEX organizes public records. It does not constitute legal advice, and a record marked *draft* or *cited* has not been reviewed by a person with legal training. Allegations are labeled as such until a court or official body has ruled. Prepared with AI assistance; every release is reviewed thoroughly by the maintainer.
+VINDEX organizes public records. It does not constitute legal advice, and a record marked *draft* or *cited* has not been reviewed by a person with legal training. Allegations are labeled as such until a court or official body has ruled. Prepared with AI assistance; every release is reviewed thoroughly by the maintainer. Records have been spot-checked against their sources.
