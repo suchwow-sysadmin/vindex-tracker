@@ -28,7 +28,7 @@ The initial public release was made on December 15, 2026. Each source was retrie
 - The list may be narrowed with two menus, to one kind of record (alleged violations, court decisions, payments) or to one verification status.
 - A record is opened by selecting it. Any ID within a record (such as `PROV-const-art1-s9-c8`) links to that record, and the "referenced by" list at the bottom shows every record that refers back to it.
 
-Every record carries three labels, which should be read before the claim itself:
+Every alleged violation carries three labels, which should be read before the claim itself; every other record carries the first:
 
 | Label | Question answered | Values |
 |---|---|---|

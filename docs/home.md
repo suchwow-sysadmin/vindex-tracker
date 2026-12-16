@@ -17,7 +17,7 @@ The name is the Latin root of *vindicate*. A *vindex* was one who asserted a cla
 
 ## Reading a record
 
-Every record carries three labels, which should be read before the claim itself.
+Every alleged violation carries three labels, which should be read before the claim itself; every other record carries the first.
 
 | Label | Question answered | Values |
 |---|---|---|
@@ -42,14 +42,6 @@ A record marked *found by court* or *found by official body* names the ruling or
 ## The Supreme Court's shadow docket
 
 Emergency rulings receive the same treatment. Each emergency ruling is recorded as a court decision, with the votes and the dissents.
-
-## Direction of the project
-
-1. **Foundation** (complete): the data model, the evidence rules and citation checking.
-2. **Review and growth:** draft records are promoted to verified by legal reviewers. State law and the military code are added.
-3. **Transfer:** ownership passes to an organization able to maintain the record over the long term.
-
-Further detail is given in [About VINDEX](VINDEX-PLAN.html).
 
 ## For contributors
 
